@@ -1,5 +1,9 @@
-## 19 cishet metalhead ally 
+##
+19 cishet metalhead ally
+not interested in online relationships. friends ok
+
 love guns and music
+
 fuck killing, lets fuck
 
 <!--
