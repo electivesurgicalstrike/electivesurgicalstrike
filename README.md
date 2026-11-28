@@ -1,23 +1,13 @@
-##
-19 cishet metalhead ally
 
-not interested in online relationships. friends ok
+19m  cishet alt rivethead metalhead.
 
-love guns and music
+chronically **OFF**line
+
+love guns, gigs and music. photography. 70s+80s. bb+pellet guns. idk. +dont like much digital media. 
+
+want to know something, just ask
+
+love listening 2 autists talk about their interests. charming. feel free 2 whisper.
 
 fuck killing, lets fuck
 
-<!--
-**electivesurgicalstrike/electivesurgicalstrike** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
