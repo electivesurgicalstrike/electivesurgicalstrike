@@ -1,4 +1,4 @@
-<a href='https://postimg.cc/YGT9JrH4' target='_blank'><img src='https://i.postimg.cc/YGT9JrH4/headerpicgut.jpg' border='0' alt='headerpicgut'></a>
+<a href='https://postimg.cc/YGT9JrH4' target='_blank'><img src='https://i.postimg.cc/YGT9JrH4/headerpicgut.jpg' border='10' alt='headerpicgut'></a>
 
 
 19m  cishet alt rivethead metalhead.
