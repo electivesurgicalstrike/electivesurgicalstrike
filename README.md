@@ -13,7 +13,7 @@ love listening 2 autists talk about their interests. charming. feel free 2 whisp
 want to know something, just ask
 
 
-▄︻デ══━一💥
+▄︻デ══━一
 
 
 fuck killing, lets fuck
