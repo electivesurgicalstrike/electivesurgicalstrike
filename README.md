@@ -1,3 +1,5 @@
+<a href='https://postimg.cc/YGT9JrH4' target='_blank'><img src='https://i.postimg.cc/YGT9JrH4/headerpicgut.jpg' border='0' alt='headerpicgut'></a>
+
 
 19m  cishet alt rivethead metalhead.
 
@@ -7,9 +9,9 @@ love guns, gigs and music. photography. art. 70s+80s. bb+pellet guns. more. +don
 
 music is everything. 1.25tb music library. cd collector. met lots of industrial artists. 
 
-want to know something, just ask
+love listening 2 autists talk about their interests. charming. feel free 2 whisper. like calling. will only call if we've been chatting 4 a bit.
 
-love listening 2 autists talk about their interests. charming. feel free 2 whisper. like calling. will only call if weve been chatting 4 a bit
+want to know something, just ask
 
 fuck killing, lets fuck
 
