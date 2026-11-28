@@ -6,7 +6,7 @@ chronically **OFF**line
 
 love guns, gigs and music. photography. art. 70s+80s. bb+pellet guns. more. +dont like much digital media. 
 
-music is everything. 1.25tb music library. cd collector. met lots of industrial artists. 
+music is everything. 1.25tb music library. cd collector. met lots of industrial artists. love underground stuff.
 
 love listening 2 autists talk about their interests. charming. feel free 2 whisper. like calling. will only call if we've been chatting 4 a bit.
 
