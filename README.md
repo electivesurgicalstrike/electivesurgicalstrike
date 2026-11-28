@@ -1,4 +1,6 @@
-## Hi there 👋
+## 19 cishet metalhead ally 
+love guns and music
+fuck killing, lets fuck
 
 <!--
 **electivesurgicalstrike/electivesurgicalstrike** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
