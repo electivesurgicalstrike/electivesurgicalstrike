@@ -4,7 +4,7 @@
 
 chronically **OFF**line
 
-love guns, gigs and music. photography. art. 70s+80s. bb+pellet guns. more. +dont like much digital media. 
+love guns, gigs and music. art. photography. 70s+80s. bb+pellet guns. more. +dont like much digital media. 
 
 music is everything. 1.25tb music library. cd collector. met lots of industrial artists. love underground stuff.
 
