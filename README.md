@@ -9,7 +9,7 @@ music is everything. 1.25tb music library. cd collector. met lots of industrial 
 
 want to know something, just ask
 
-love listening 2 autists talk about their interests. charming. feel free 2 whisper.
+love listening 2 autists talk about their interests. charming. feel free 2 whisper. like calling. will only call if weve been chatting 4 a bit
 
 fuck killing, lets fuck
 
