@@ -4,7 +4,7 @@
 
 chronically **OFF**line
 
-love guns, gigs and music. +more
+love guns, gigs and music. militaria. art. +more
 
 music is everything. 1.25tb music library. cd collector. met lots of industrial metal artists. love underground stuff.
 
